@@ -1,8 +1,8 @@
 import { Route, Routes } from "react-router-dom";
 import Home from "./pages/Home";
-import Preview from "./pages/preview";
+import Preview from "./pages/Preview";
 import Dashboard from "./pages/Dashboard";
-import Layout from "./pages/layout";
+import Layout from "./pages/Layout";
 import ResumeBuilder from "./pages/ResumeBuilder";
 import Login from "./pages/Login";
 
